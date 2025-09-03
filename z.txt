@@ -1,0 +1,22 @@
+got config --global user.name Ghanshyam18n - Typo; intended to set global Git username (failed).
+git --version - Checks installed Git version.
+git config --global "Ghanshyam18n" - Failed attempt to set global config without section.
+git config --global user.name "Ghanshyam18n" - Sets global Git username for commits.
+git config --global user.email ghanshyam18n@gmail.com - Sets global Git email for commits.
+git config --list - Lists all global Git configuration settings.
+ls -ls - Lists directory files with details (size, permissions).
+git init - Initializes a new Git repository in the current directory.
+ls -la - Lists all directory files, including hidden ones (e.g., .git).
+git status - Displays the current repository state (branch, staged/unstaged files).
+git add index.html - Attempts to stage index.html (failed, file didn’t exist).
+git add gitc.txt - Stages gitc.txt for the next commit.
+git commit -m "first version of git command list" - Commits staged changes with a message.
+git branch - Lists all branches, showing the current branch.
+git log - Shows commit history in reverse chronological order.
+git diff - Displays unstaged changes between working directory and last commit.
+git add gitc.txt - Stages modified gitc.txt for another commit.
+git commit -m "This is a v2 of Gitc.txt" - Commits staged changes with a new message.
+git show 914c215ae5a22d5440c441884dcd043877cbffae:gitc.txt - Attempts to show gitc.txt at specific commit (failed).
+
+
+git commit -m " second v  - B"
