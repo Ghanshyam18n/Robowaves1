@@ -1,0 +1,10 @@
+git init 
+git config user.name Ghanshyam18n
+git config user.email ghanshyam18n@gmail.com
+git add <file_name>
+git status
+git commit -m "Msg"
+git log
+git remote add origin <URL>
+git push origin master
+git pull origin master
