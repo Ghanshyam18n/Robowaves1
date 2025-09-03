@@ -1,0 +1,86 @@
+1 git branch 
+git branch
+2 git branch <branch_name>
+3 git switch <branch_name>
+4 git branch -d / -D <branch_name>        // -D to delete branch forcefully    
+
+git hot_fix
+
+git branch hit_fix
+git 
+
+
+git log --online //
+
+touch z.txt    //
+
+git status 
+
+git add z.txt
+
+git commit -m "this is z file"
+
+
+
+push -
+
+   git push origin hot_fix
+   
+
+
+
+
+rename branch - 
+git branch -m <ol_name> <new_name>
+
+git push origin <branch_name>
+
+short cut
+git checkout -b release 
+
+
+switch
+git checkout master       / git switch
+
+get checkout -b master
+
+
+-------------
+git config --global user.name Ghanshyam18n
+git config --global user.email ghanshyam18n@gmail.com
+
+
+git remote add origin <URL>
+
+
+ls
+
+git pull origin master
+
+ls
+
+git branch 
+
+git checkout -b hot_fix origin/hot_fix //branch name
+git fetch -- to update the info local repo to remote repo
+git checkout -b hot_fix origin/hot_fix
+
+
+
+
+
+
+
+
+
+Branching commands 
+
+git brach 
+git branch <branch_name>
+
+git switch <branch_name>
+
+git branch -d / -D <branch_name>
+
+
+
